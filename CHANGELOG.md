@@ -6,7 +6,7 @@ This project uses [Semantic Versioning 2.0.0](http://semver.org/), the format is
 
 ### Removed
 
-- Removed the unused `Dnsimple::Struct::Collaborator`. The methods that returned it were removed in 11.0.0.
+- **BREAKING**: Removed the unused `Dnsimple::Struct::Collaborator`. The methods that returned it were removed in 11.0.0.
 
 ## 13.1.0 - 2026-09-17
 
